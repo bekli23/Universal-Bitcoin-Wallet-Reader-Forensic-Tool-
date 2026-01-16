@@ -4,7 +4,7 @@
 A powerful, standalone C++ tool designed to parse, analyze, and decrypt Bitcoin Core `wallet.dat` files (Berkeley DB format).
 
 This tool performs a forensic analysis of the wallet file, extracting metadata, timestamps, derivation paths, and keys. It supports both unencrypted and encrypted wallets (if the password is provided) and generates Hashcat-compatible hashes for password recovery.
-
+Support https://bitcointalk.org/index.php?topic=5571721.msg66302317#msg66302317
 ## 🚀 Features
 
 * **Berkeley DB Parsing:** Native reading of `wallet.dat` structures (BTree).
